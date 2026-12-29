@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    
+	<name>Steamworld Uniforms - Prestige</name>
+    <author>Koni</author>
+    <packageId>Koni.SteamworldUniforms.Prestige</packageId>
+	<modIconPath IgnoreIfNoMatchingField="True">UI/SteamworldUniformsIcon</modIconPath>
+    <supportedVersions>
+	  <li>1.5</li>
+	  <li>1.6</li>
+	  <li>1.7</li>
+    </supportedVersions>
+    <description>Steamworld Uniforms – Prestige is a companion mod to Steamworld Uniforms, adding the prestige tier to various uniform items; some previously part of the parent mod.</description>
+	<modDependencies>
+	  <li>
+		<packageId>Koni.Misc.SteamworldUniforms</packageId>
+		<displayName>Steamworld Uniforms</displayName>
+		<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2903838198</steamWorkshopUrl>
+	  </li>
+	</modDependencies>
+	<loadAfter>
+		<li>Koni.Misc.SteamworldUniforms</li>
+	</loadAfter>
+</ModMetaData>

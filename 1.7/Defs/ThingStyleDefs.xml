@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingStyleDef>
+    <defName>StWoUn_PithHelmPrestigeIslamic</defName>
+    <wornGraphicPath>Apparel/Head/Helmets/PrestigePithHelmetIslamic</wornGraphicPath>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigePithHelmetIslamic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+	  <drawSize>(0.7, 0.7)</drawSize>
+    </graphicData>
+  </ThingStyleDef>
+ 
+</Defs>

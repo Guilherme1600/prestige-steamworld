@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PawnKindDef ParentName="ImperialTrooperBase">
+    <defName>StWoUn_PrestigeTrooper</defName>
+    <label>trooper captain</label>
+    <apparelColor>(90,90,90)</apparelColor>
+	<titleSelectOne>
+      <li>Yeoman</li>
+      <li>Acolyte</li>
+      <li>Knight</li>
+	  <li>Praetor</li>
+    </titleSelectOne>
+	<apparelTags>
+      <li>IndustrialBasic</li>
+      <li>IndustrialAdvanced</li>
+      <li>IndustrialMilitaryBasic</li>
+      <li>IndustrialMilitaryAdvanced</li>
+    </apparelTags>
+	<apparelRequired Inherit="False">
+      <li>Apparel_FlakVest</li>
+      <li>Apparel_FlakPants</li>
+    </apparelRequired>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>UpperHead</bodyPartGroup>
+        <requiredTag>SteamworldMilitaryRoyal</requiredTag>
+        <alternateTagChoices>
+          <li>
+            <tag>RoyalTier3</tag>
+            <chance>0.07</chance>
+          </li>
+        </alternateTagChoices>
+      </li>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>OnSkin</apparelLayer>
+        <requiredTag>RoyalTier2</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+		<apparelLayer>Shell</apparelLayer>
+        <requiredTag>SteamworldMilitaryRoyal</requiredTag>
+      </li>
+	  <li>
+        <bodyPartGroup>Shoulders</bodyPartGroup>
+		<alternateTagChoices>
+		  <li>
+			<tag>SteamworldMilitaryRoyal</tag>
+			<chance>0.3</chance>
+		  </li>
+		</alternateTagChoices>
+      </li>
+	  <li>
+        <bodyPartGroup>Arms</bodyPartGroup>
+		<alternateTagChoices>
+		  <li>
+			<tag>SteamworldMilitaryRoyal</tag>
+			<chance>0.5</chance>
+		  </li>
+		</alternateTagChoices>
+      </li>
+    </specificApparelRequirements>
+    <techHediffsTags>
+      <li>ImplantEmpireCommon</li>
+    </techHediffsTags>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>4~10</range>
+      </li>
+    </skills>
+    <disallowedTraits>
+      <li>Brawler</li>
+    </disallowedTraits>
+    <initialResistanceRange>19~31</initialResistanceRange>
+    <useFactionXenotypes>false</useFactionXenotypes>
+    <xenotypeSet>
+      <xenotypeChances>
+        <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.03</Neanderthal>
+        <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.25</Hussar>
+        <Genie MayRequire="Ludeon.RimWorld.Biotech">0.03</Genie>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
+</Defs>

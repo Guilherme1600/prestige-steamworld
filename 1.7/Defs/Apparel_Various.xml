@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="StWoUn_UniformJacketBase" Name="StWoUn_UniformJacketPrestigeBase" Abstract="True">
+    <graphicData>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+	<statBases>
+      <WorkToMake>19500</WorkToMake>
+	</statBases>
+	<recipeMaker>
+      <researchPrerequisites>
+		<li>SteamworldResearch_Uniforms</li>
+		<li MayRequire="Ludeon.RimWorld.Royalty">RoyalApparel</li>
+	  </researchPrerequisites>
+    </recipeMaker>
+	<costList>
+      <Steel>5</Steel>
+	  <Gold>5</Gold>
+    </costList>
+    <apparel>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>PrestigeCombatGear</li>
+		<li>SteamworldMilitaryRoyal</li>
+      </tags>
+    </apparel>
+	<generateCommonality>0.1</generateCommonality>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_UniformJacketPrestigeBase">
+    <defName>StWoUn_GuardJacketPrestige</defName>
+    <label>prestige guard jacket</label>
+    <description>A tough double breasted jacket with a high collar and shoulder pieces.</description>
+    <graphicData>
+      <texPath>Apparel/GuardJacketPrestige/GuardJacketPrestige</texPath>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <costStuffCount>85</costStuffCount>	
+	<costList Inherit="False">
+      <Steel>10</Steel>
+	  <Gold>5</Gold>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/GuardJacketPrestige/GuardJacketPrestige</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+	</apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_UniformJacketPrestigeBase">
+    <defName>StWoUn_HussarJacketPrestige</defName>
+    <label>prestige hussar jacket</label>
+    <description>A tough passementred jacket, also called attila or dolman, with a high collar and shoulder pieces. Historically the hussars are a light cavalry unit with an adventorous reputaion, orginating from central europe.</description>
+    <graphicData>
+      <texPath>Apparel/HussarJacketPrestige/HussarJacketPrestige</texPath>
+    </graphicData>
+    <costStuffCount>80</costStuffCount>	
+	<costList Inherit="False">
+      <Cloth>15</Cloth>
+	  <Gold>5</Gold>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/HussarJacketPrestige/HussarJacketPrestige</wornGraphicPath>
+	</apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_UniformJacketPrestigeBase">
+    <defName>StWoUn_ParadeJacketPrestige</defName>
+    <label>prestige parade jacket</label>
+    <description>A tough single breasted jacket with a high collar and shoulder pieces.</description>
+    <graphicData>
+      <texPath>Apparel/ParadeJacketPrestige/ParadeJacketPrestige</texPath>
+    </graphicData>
+    <costStuffCount>80</costStuffCount>
+    <apparel>
+      <wornGraphicPath>Apparel/ParadeJacketPrestige/ParadeJacketPrestige</wornGraphicPath>
+	</apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="StWoUn_UniformJacketPrestigeBase">
+    <defName>StWoUn_TropicalJacketPrestige</defName>
+    <label>prestige tropical jacket</label>
+    <description>A tough jacket with a half length button facing, a high collar and shoulder pieces. It is made to withstand in warmer climate.</description>
+    <graphicData>
+      <texPath>Apparel/TropicalJacketPrestige/TropicalJacketPrestige</texPath>
+    </graphicData>
+	<statBases>
+      <StuffEffectMultiplierInsulation_Cold>0.45</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.8</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>Apparel/TropicalJacketPrestige/TropicalJacketPrestige</wornGraphicPath>
+	</apparel>
+  </ThingDef>
+  
+	<!-- Armour -->
+
+  <ThingDef ParentName="SteamworldArmour">
+    <defName>StWoUn_PrestigeCuirass</defName>
+    <label>prestige cuirass</label>
+	<recipeMaker>      
+	  <skillRequirements>
+        <Crafting>9</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/PrestigeCuirass/PrestigeCuirass</texPath>
+    </graphicData>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+    </statBases>
+	<apparel>
+      <wornGraphicPath>Apparel/PrestigeCuirass/PrestigeCuirass</wornGraphicPath>
+	  <tags>
+        <li>PrestigeCombatGear</li>
+      </tags>
+	</apparel>
+	<generateCommonality>0.01</generateCommonality>
+	<costList>
+      <Gold>5</Gold>
+    </costList>
+  </ThingDef>
+  
+  <!-- Misc -->
+  
+  <ThingDef ParentName="ApparelMakeableBase" Name="StWoUn_Gold" Abstract="True">
+    <graphicData>
+	  <drawSize>0.85</drawSize>
+    </graphicData>
+	<recipeMaker>
+      <researchPrerequisites>
+		<li>SteamworldResearch_Uniforms</li>
+		<li MayRequire="Ludeon.RimWorld.Royalty">NobleApparel</li>
+	  </researchPrerequisites>
+    </recipeMaker>
+	<costList>
+      <Gold>4</Gold>
+    </costList>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>20000</WorkToMake>
+      <Mass>1.7</Mass>
+      <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+	<equippedStatOffsets>
+	  <SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.15</SuppressionPower>
+	  <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.15</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+	  <layers>
+        <li>Shell</li>
+      </layers>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+		<!--li>IndustrialMilitaryAdvanced</li-->
+		<li>SteamworldMilitaryRoyal</li>
+      </tags>
+	  <defaultOutfitTags>
+        <li>Soldier</li>
+		<li>Nudist</li>
+      </defaultOutfitTags>
+    </apparel>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_Gold">
+    <defName>StWoUn_EpaulettesGold</defName>
+    <label>golden epaulettes</label>
+    <description>A pair of ornamantal soulder pieces displaying high ranks.</description>
+    <graphicData>
+      <texPath>Apparel/Epaulettes/Gold/Epaulettes</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Apparel/Epaulettes/Gold/Epaulettes</wornGraphicPath>
+      <bodyPartGroups>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+    </apparel>
+	<equippedStatOffsets>
+	  <MentalBreakThreshold>-0.15</MentalBreakThreshold>
+    </equippedStatOffsets>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_Gold">
+    <defName>StWoUn_AiguilletteGold</defName>
+    <label>aiguillette</label>
+    <description>An ornamantal braidet cord displaying high ranks.</description>
+    <graphicData>
+      <texPath>Apparel/Aiguillette/Gold/Aiguillette</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Apparel/Aiguillette/Gold/Aiguillette</wornGraphicPath>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+    </apparel>
+	<equippedStatOffsets>
+	  <ShootingAccuracyPawn>0.15</ShootingAccuracyPawn>
+    </equippedStatOffsets>
+  </ThingDef>
+
+</Defs>

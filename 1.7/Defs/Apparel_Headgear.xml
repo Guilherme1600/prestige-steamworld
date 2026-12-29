@@ -1,0 +1,309 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="StWoUn_Caps_Base" Name="StWoUn_CapsPrestige_Base" Abstract="True">
+    <graphicData>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+	<apparel>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>PrestigeCombatGear</li>
+		<li>SteamworldMilitaryRoyal</li>
+		<li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+      </tags>
+	  <developmentalStageFilter>Adult</developmentalStageFilter>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+	<generateCommonality>0.1</generateCommonality>
+	<recipeMaker>
+      <researchPrerequisites><li MayRequire="Ludeon.RimWorld.Royalty">RoyalApparel</li></researchPrerequisites>
+    </recipeMaker>
+		<costList>
+      <Gold>4</Gold>
+    </costList>
+	<equippedStatOffsets>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.05</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_CapsPrestige_Base">
+    <defName>StWoUn_KepiPrestige</defName>
+    <label>prestige képi</label>
+    <description>A short and soft cylindrical forage cap with a peak.</description>
+	<costStuffCount>40</costStuffCount>
+    <graphicData>
+      <texPath>Apparel/Head/Caps/KepiPrestige</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stuffCategories>
+      <li>Fabric</li>
+	  <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>8000</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+	<equippedStatOffsets>
+	  <SocialImpact>0.2</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Caps/KepiPrestige</wornGraphicPath>
+	   <tags>
+		<li>Western</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_CapsPrestige_Base">
+    <defName>StWoUn_BicornePrestige</defName>
+    <label>prestige bicorne</label>
+    <description>A broad hat with its brim folded up forming two corners.</description>
+	<costStuffCount>50</costStuffCount>
+    <graphicData>
+      <texPath>Apparel/Head/Caps/BicornePrestige</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <stuffCategories>
+      <li>Fabric</li>
+	  <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>9500</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+	<equippedStatOffsets>
+	  <SocialImpact>0.2</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Caps/BicornePrestige</wornGraphicPath>
+	  <tags>
+        <li>Naval</li>
+      </tags>
+    </apparel>
+	<colorGenerator Class="ColorGenerator_Options" Inherit="False">
+      <options>
+		<li>
+          <weight>15</weight>
+          <only>(58,58,58)</only><!--> stranger in black black <-->
+        </li>
+		<li>
+          <weight>5</weight>
+          <only>(0.4,0.3,0.15)</only><!--> tribalwear brown <-->
+        </li>
+      </options>
+    </colorGenerator>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_CapsPrestige_Base">
+    <defName>StWoUn_FezPrestige</defName>
+    <label>prestige fez</label>
+    <description>A soft, stiff cylindrical cap with a tassle on top.</description>
+	<costStuffCount>45</costStuffCount>
+    <graphicData>
+      <texPath>Apparel/Head/Caps/FezPrestige</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>9500</WorkToMake>
+      <Mass>0.1</Mass>
+      <StuffEffectMultiplierInsulation_Cold>0.0</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+	<equippedStatOffsets>
+	  <SocialImpact>0.2</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Caps/FezPrestige</wornGraphicPath>
+	  <tags>
+        <li>Zouave</li>	
+      </tags>
+    </apparel>
+	<colorGenerator Class="ColorGenerator_Options" Inherit="False">
+      <options>
+		<li>
+          <weight>20</weight>
+          <only>(114,12,12)</only><!--> bestower red <-->
+        </li>
+		<li>
+          <weight>5</weight>
+          <only>(95, 20, 133)</only><!--> stellarch violet <-->
+        </li>
+      </options>
+    </colorGenerator>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_CapsPrestige_Base">
+    <defName>StWoUn_BusbyPrestige</defName>
+    <label>prestige busby</label>
+    <description>A stiff cylindrical fur cap ending in a tassled bag.</description>
+	<costStuffCount>35</costStuffCount>
+	<costList>
+	  <Cloth>15</Cloth>
+    </costList>
+    <graphicData>
+      <texPath>Apparel/Head/Caps/BusbyPrestige</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stuffCategories>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>9500</WorkToMake>
+      <Mass>0.2</Mass>
+      <StuffEffectMultiplierInsulation_Cold>0.4</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+	<equippedStatOffsets>
+	  <SocialImpact>0.07</SocialImpact>
+	  <MeleeHitChance>1.05</MeleeHitChance>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Caps/BusbyPrestige</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_CapsPrestige_Base">
+    <defName>StWoUn_BearskinPrestige</defName>
+    <label>prestige bearskin</label>
+    <description>A high cylindrical fur cap.</description>
+	<costStuffCount>50</costStuffCount>
+    <graphicData>
+      <texPath>Apparel/Head/Caps/BearskinPrestige</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stuffCategories>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>0.22</Mass>
+      <StuffEffectMultiplierInsulation_Cold>0.4</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+	<equippedStatOffsets>
+	  <RangedCooldownFactor>-0.1</RangedCooldownFactor>
+	  <MentalBreakThreshold>-0.1</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Caps/BearskinPrestige</wornGraphicPath>
+	  <tags>
+        <li>Grenadier</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+	<!--> Helmets <-->
+
+  <ThingDef ParentName="StWoUn_Helmet_Base" Name="StWoUn_HelmetPrestige_Base" Abstract="True">
+	<costList>
+      <Gold>4</Gold>
+    </costList>
+    <statBases>
+      <WorkToMake>9000</WorkToMake> 
+    </statBases>
+	<apparel>
+      <tags>
+		<li>PrestigeCombatGear</li>
+		<li>SteamworldMilitaryRoyal</li>
+      </tags>
+	</apparel>
+	<generateCommonality>0.1</generateCommonality>
+  </ThingDef>
+  
+  <ThingDef ParentName="StWoUn_HelmetPrestige_Base">
+    <defName>StWoUn_SpikedHelmPrestige</defName>
+    <label>prestige spiked helmet</label>
+    <description>A light round helmet made from sheet metal. It has metallic inlay for extra protection and an iconic spike on top.</description>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigeSpikedHelmet</texPath>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Apparel/Head/Helmets/PrestigeSpikedHelmet</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_HelmetPrestige_Base">
+    <defName>StWoUn_PlumedHelmPrestige</defName>
+    <label>prestige plumed helmet</label>
+    <description>A light round helmet made from sheet metal. It has metallic inlay for extra protection and a furry plume on top.</description>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigePlumedHelmet</texPath>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Apparel/Head/Helmets/PrestigePlumedHelmet</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_HelmetPrestige_Base">
+    <defName>StWoUn_ShakoHelmPrestige</defName>
+    <label>prestige shako helmet</label>
+    <description>A light flat topped helmet made from sheet metal. It has metallic inlay for extra protection and a plume on its front.</description>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigeShakoHelm</texPath>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Apparel/Head/Helmets/PrestigeShakoHelm</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="StWoUn_HelmetPrestige_Base">
+    <defName>StWoUn_DragoonHelmPrestige</defName>
+    <label>prestige dragoon helmet</label>
+    <description>A light round helmet made from sheet metal. It has metallic inlay for extra protection and a metal ridge on top.</description>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigeDragoonHelm</texPath>
+    </graphicData>
+	<apparel>
+      <wornGraphicPath>Apparel/Head/Helmets/PrestigeDragoonHelm</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+	<!--> unstuffed <-->
+ 
+  <ThingDef ParentName="StWoUn_PithHelm">
+	<defName>StWoUn_PithHelmPrestige</defName>
+    <label>prestige pith helmet</label>
+    <description>A light helmet made from pith and covered in canvas and decorated with golden elements. It's design protects well from sun and heat.</description>
+    <graphicData>
+      <texPath>Apparel/Head/Helmets/PrestigePithHelmet</texPath>
+    </graphicData>
+	<costList>
+	  <Gold>4</Gold>
+    </costList>
+    <statBases>
+      <WorkToMake>9000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>Apparel/Head/Helmets/PrestigePithHelmet</wornGraphicPath>
+	  <tags>
+        <li>SteamworldMilitaryRoyal</li>
+      </tags>
+    </apparel>
+	<!--randomStyleChance>0.5</randomStyleChance>
+	<randomStyle>
+	  <li>
+		<styleDef>SteamworldUniforms_PrestigePithHelmA</styleDef>
+	  </li>
+	</randomStyle-->
+	<generateCommonality>0.1</generateCommonality>
+  </ThingDef>
+  
+</Defs>
